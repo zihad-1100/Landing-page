@@ -1,0 +1,218 @@
+```css
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+    color:#222;
+}
+
+
+/* Header */
+
+header{
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#2563eb;
+}
+
+
+nav a{
+    text-decoration:none;
+    margin-left:25px;
+    color:#333;
+}
+
+
+nav a:hover{
+    color:#2563eb;
+}
+
+
+
+/* Hero */
+
+.hero{
+    min-height:90vh;
+    padding:0 8%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    background:linear-gradient(135deg,#eff6ff,#fff);
+}
+
+
+.hero-text{
+    width:50%;
+}
+
+
+.hero-text h1{
+    font-size:55px;
+    line-height:1.2;
+    margin-bottom:20px;
+}
+
+
+.hero-text span{
+    color:#2563eb;
+}
+
+
+.hero-text p{
+    font-size:18px;
+    color:#555;
+    margin-bottom:30px;
+}
+
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+}
+
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+
+
+.hero-img{
+    width:40%;
+}
+
+
+.hero-img img{
+    width:100%;
+}
+
+
+
+/* Features */
+
+.features{
+    padding:70px 8%;
+    text-align:center;
+}
+
+
+.features h2{
+    font-size:35px;
+    margin-bottom:40px;
+}
+
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+}
+
+
+.card{
+    width:300px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+
+.card p{
+    color:#666;
+}
+
+
+
+/* Contact */
+
+.contact{
+    background:#2563eb;
+    color:white;
+    text-align:center;
+    padding:60px 8%;
+}
+
+
+.contact h2{
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+
+.contact .btn{
+    background:white;
+    color:#2563eb;
+}
+
+
+
+/* Footer */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    header{
+        flex-direction:column;
+        gap:20px;
+    }
+
+
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        padding-top:50px;
+    }
+
+
+    .hero-text,
+    .hero-img{
+        width:100%;
+    }
+
+
+    .hero-text h1{
+        font-size:40px;
+    }
+
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+}
+```
